@@ -1,3 +1,3 @@
 Welcome to the Projector wiki!
 
-View more on link below
+View more on https://fizzyland.herokuapp.com
